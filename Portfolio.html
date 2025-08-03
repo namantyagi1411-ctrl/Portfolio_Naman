@@ -1,0 +1,235 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naman Tyagi - Portfolio</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0a0a0a;
+  color: #fff;
+  overflow-x: hidden;
+}
+#particles-js {
+  position: fixed;
+  width: 100%; height: 100%;
+  z-index: -1;
+}
+nav {
+  position: fixed; top:0; width:100%;
+  display:flex; justify-content:center; gap:30px;
+  padding:15px; background:rgba(0,0,0,0.7);
+  z-index: 1000; backdrop-filter: blur(5px);
+}
+nav a {
+  color: #fff; text-decoration:none;
+  font-weight:500; transition:0.3s;
+}
+nav a:hover { color: #00f0ff; text-shadow: 0 0 8px #00f0ff; }
+section {
+  padding:100px 20px;
+  max-width: 1000px; margin:auto;
+}
+h1, h2 { color: #00f0ff; text-shadow: 0 0 10px #00f0ff; }
+.hero {
+  height: 100vh; display:flex; flex-direction:column;
+  justify-content:center; align-items:center; text-align:center;
+}
+.hero h1 {
+  font-size: 3rem;
+  background: linear-gradient(90deg, #00f0ff, #ff00ff);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  animation: glow 3s ease-in-out infinite;
+}
+@keyframes glow {
+  0%,100% { filter: drop-shadow(0 0 10px #00f0ff); }
+  50% { filter: drop-shadow(0 0 20px #ff00ff); }
+}
+.btn {
+  background: #00f0ff; color: #000;
+  padding: 12px 25px; border-radius: 25px;
+  text-decoration:none; font-weight:600;
+  margin-top:20px; display:inline-block;
+  box-shadow: 0 0 10px #00f0ff;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #ff00ff; color:#fff;
+  box-shadow: 0 0 20px #ff00ff;
+}
+.timeline {
+  padding-left: 20px; border-left: 3px solid #ff00ff;
+}
+.timeline div { margin: 15px 0; opacity: 0; transform: translateX(-30px); transition: 0.6s; }
+.timeline div.show { opacity: 1; transform: translateX(0); }
+.card-grid {
+  display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 20px;
+}
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px; border-radius: 10px; text-align: center;
+  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 0 10px rgba(0,240,255,0.3);
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px #00f0ff;
+}
+form { display: grid; gap: 15px; max-width: 400px; margin: auto; }
+input, textarea {
+  padding: 10px; border: none; border-radius: 6px;
+}
+button {
+  padding: 12px; background: #00f0ff; border: none; border-radius: 25px;
+  font-weight: bold; color: #000;
+  box-shadow: 0 0 10px #00f0ff;
+}
+button:hover { background: #ff00ff; color: #fff; box-shadow: 0 0 20px #ff00ff; }
+footer {
+  text-align:center; padding:20px; font-size:0.9em; opacity:0.6;
+}
+</style>
+</head>
+<body>
+
+
+<!-- Particles Background -->
+<div id="particles-js"></div>
+
+
+<!-- Navigation -->
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#achievements">Achievements</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+
+<!-- Home Section -->
+<section id="home" class="hero">
+  <h1>Naman Tyagi</h1>
+  <h2 id="typing"></h2>
+  <p>"Inspiring peers, challenging limits, and striving for excellence — every single day."</p>
+  <a href="#about" class="btn">Explore My Journey</a>
+</section>
+
+
+<!-- About Section -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a 10th grade student at <b>Ramagya School</b> with a passion for leadership, public speaking, and sports. I thrive in high-pressure environments, whether on stage during a debate or on the cricket field representing my school.</p>
+  
+  <h3>My Journey</h3>
+  <div class="timeline">
+    <div><b>2023:</b> Parliamentary Debates</div>
+    <div><b>2024:</b> First MUN Conference</div>
+    <div><b>2024:</b> Student Council Member</div>
+    <div><b>2024:</b> Rhapsody (Cultural Festival)</div>
+    <div><b>2024:</b> Bennett Quiz Semi-Finalist</div>
+    <div><b>2025:</b> Secretariat Role in MUN</div>
+  </div>
+
+
+  <h3>Fun Facts</h3>
+  <ul>
+    <li>Can speak on stage without preparation</li>
+    <li>Reads debate topics like novels</li>
+  </ul>
+</section>
+
+
+<!-- Achievements Section -->
+<section id="achievements">
+  <h2>Achievements</h2>
+  <div class="card-grid">
+    <div class="card">Scored 91% in 9th Grade</div>
+    <div class="card">6+ MUNs Participant</div>
+    <div class="card">Secretariat in MUN</div>
+    <div class="card">CBSE Cricket Zonals Player</div>
+    <div class="card">Many Parliamentary Debates</div>
+    <div class="card">Student Council Member</div>
+  </div>
+</section>
+
+
+<!-- Contact Section -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+
+<!-- Footer -->
+<footer>© 2025 Naman Tyagi. All rights reserved.</footer>
+
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script>
+// Typing effect
+const textArray = ["Student", "Leader", "Public Speaker", "Sportsman"];
+let typingElement = document.getElementById("typing");
+let arrayIndex = 0, charIndex = 0;
+function type() {
+  if (charIndex < textArray[arrayIndex].length) {
+    typingElement.textContent += textArray[arrayIndex].charAt(charIndex);
+    charIndex++;
+    setTimeout(type, 100);
+  } else {
+    setTimeout(erase, 2000);
+  }
+}
+function erase() {
+  if (charIndex > 0) {
+    typingElement.textContent = textArray[arrayIndex].substring(0, charIndex - 1);
+    charIndex--;
+    setTimeout(erase, 50);
+  } else {
+    arrayIndex = (arrayIndex + 1) % textArray.length;
+    setTimeout(type, 500);
+  }
+}
+document.addEventListener("DOMContentLoaded", type);
+
+
+// Timeline scroll reveal
+const timelineItems = document.querySelectorAll(".timeline div");
+window.addEventListener("scroll", () => {
+  const triggerBottom = window.innerHeight * 0.85;
+  timelineItems.forEach(item => {
+    const boxTop = item.getBoundingClientRect().top;
+    if (boxTop < triggerBottom) {
+      item.classList.add("show");
+    }
+  });
+});
+
+
+// Particles.js config
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 80, density: { enable: true, value_area: 800 } },
+    color: { value: "#00f0ff" },
+    shape: { type: "circle" },
+    opacity: { value: 0.5 },
+    size: { value: 3 },
+    move: { enable: true, speed: 2 }
+  }
+});
+</script>
+
+
+</body>
+</html>
